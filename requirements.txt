@@ -1,0 +1,7 @@
+openreward
+openai>=1.0.0
+pandas
+pyarrow
+pydantic
+fastapi
+uvicorn
