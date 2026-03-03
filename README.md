@@ -41,7 +41,7 @@ Single-turn.
 
 ## Environment Difficulty
 
-Tasks require generating detailed, factually accurate long-form responses. The SAFE evaluation pipeline penalizes both factual errors and irrelevant content, requiring agents to balance comprehensiveness with accuracy.
+[Put environment difficulty here]
 
 ## Other Environment Requirements
 
