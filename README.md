@@ -17,7 +17,7 @@ Agents in LongFact are given a standard environment with no sandbox or file syst
 
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[MIT](https://opensource.org/licenses/MIT).
 
 ## Tasks
 
@@ -41,7 +41,7 @@ Single-turn.
 
 ## Environment Difficulty
 
-[Put environment difficulty here]
+The original paper evaluates 13 models across four model families (Gemini, GPT, Claude, PaLM-2) using F1@K metrics. Top performers were GPT-4-Turbo, Gemini-Ultra, and PaLM-2-L-IT-RLHF. Larger models consistently achieve higher factual precision than smaller variants within the same family.
 
 ## Other Environment Requirements
 
@@ -51,7 +51,7 @@ OpenAI API key required for fact decomposition and web-search-based verification
 
 Agents in LongFact generate factual responses in a standard environment. The environment does not present direct safety risks.
 
-## Citations
+## Citation
 
 ```bibtex
 @inproceedings{wei2024longfact,
